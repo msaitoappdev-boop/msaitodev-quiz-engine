@@ -53,7 +53,7 @@ afterEvaluate {
             register<MavenPublication>("release") {
                 groupId = "com.msaitodev.quiz"
                 artifactId = "quiz-feature-main"
-                version = "1.2.0"
+                version = "1.3.0"
                 from(components["release"])
             }
         }
@@ -63,7 +63,7 @@ afterEvaluate {
 dependencies {
     // 全てのコアライブラリを Maven 形式で参照
     implementation("com.msaitodev.core:core-common:1.1.0")
-    implementation("com.msaitodev.core:core-ads:1.1.0")
+    implementation("com.msaitodev.core:core-ads:1.2.0")
     implementation("com.msaitodev.core:core-notifications:1.1.0")
     implementation("com.msaitodev.core:core-navigation:1.0.1")
     implementation("com.msaitodev.core:core-cloud-sync:1.2.0")
